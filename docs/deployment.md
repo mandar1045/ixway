@@ -689,7 +689,7 @@ through the same install up to a first request.
 
 The release tag you check out picks the version. This checks out the newest
 release and copies the settings files, readable only by you. To run another
-release, check out its tag instead, for example `git checkout v2026.12.1`.
+release, check out its tag instead, for example `git checkout v2026.12.2`.
 
 ```sh
 git clone https://github.com/Ixway-Labs/ixway

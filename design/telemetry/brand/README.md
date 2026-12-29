@@ -8,11 +8,12 @@ The wordmark is drawn, not typeset. Its five letters are built from the mark's o
 
 ## Files
 
-All SVGs are filled outlines (no strokes) with tight bounding boxes. Each comes in four colours: `-ink`, `-paper`, `-lime`, and `-current` (`fill="currentColor"`, for inline use in HTML).
+All SVGs are filled outlines (no strokes) with tight bounding boxes. Each comes in four colours: `-ink`, `-paper`, `-lime`, and `-current` (`fill="currentColor"`, for inline use in HTML). `ixway-lockup-tile.svg` is the exception: one file, with its own ground and clear space.
 
 | File | Use |
 | --- | --- |
 | `svg/ixway-lockup-*.svg` | Primary logo: mark + wordmark, horizontal. |
+| `svg/ixway-lockup-tile.svg` | The horizontal lockup in ink on a rounded lime tile. Use where the page may be light or dark and you can't tell which, such as the repository README. |
 | `svg/ixway-lockup-stacked-*.svg` | Square-ish spaces: covers, splash, social cards. |
 | `svg/ixway-mark-*.svg` | The mark alone, 24px and up. |
 | `svg/ixway-mark-small-*.svg` | The mark below 24px (heavier stroke, 6.4 vs 5.4 on the 48 grid). Use in the sidebar chip and favicons. |

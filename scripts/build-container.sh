@@ -2,7 +2,7 @@
 set -euo pipefail
 root=$(cd "$(dirname "$0")/.." && pwd)
 image=${1:?Usage: scripts/build-container.sh IMAGE}
-version=${IXWAY_BUILD_VERSION:-2026.12.1-local}
+version=${IXWAY_BUILD_VERSION:-2026.12.2-local}
 evidence=${CONTAINER_EVIDENCE_DIR:-"$root/tmp/container-evidence"}
 mkdir -p "$evidence"
 evidence=$(cd "$evidence" && pwd)

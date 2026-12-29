@@ -35,7 +35,7 @@ and pass them on.
    ```
 
    The release you check out is the version you run. To run another one, check
-   out its tag instead, for example `git checkout v2026.12.1`.
+   out its tag instead, for example `git checkout v2026.12.2`.
 
 3. Select the release image, generate the secrets and set the public URL.
 
@@ -57,7 +57,7 @@ and pass them on.
    ```
 
    **Check:** the last line prints the release you checked out, such as
-   `IXWAY_IMAGE_TAG=2026.12.1`. `<HOST_NAME>` is the name your team opens in a
+   `IXWAY_IMAGE_TAG=2026.12.2`. `<HOST_NAME>` is the name your team opens in a
    browser, such as `ixway.example.com`. Every link Ixway generates uses
    `IXWAY_PUBLIC_URL`.
    Non-loopback installs need HTTPS; see

@@ -41,7 +41,7 @@ request deadline. They are not the primary path qualified by this guide.
 
 Install Docker with Compose, then check out the newest release. The release tag
 you check out picks the version; to run another one, check out its tag instead,
-for example `git checkout v2026.12.1`.
+for example `git checkout v2026.12.2`.
 
 ```sh
 git clone https://github.com/Ixway-Labs/ixway
@@ -60,7 +60,7 @@ grep '^IXWAY_IMAGE_TAG=' .env
 ```
 
 The last line prints the release that both Ixway services run, such as
-`IXWAY_IMAGE_TAG=2026.12.1`. Keep the two settings files readable only by you,
+`IXWAY_IMAGE_TAG=2026.12.2`. Keep the two settings files readable only by you,
 as above. [Verify the release's signature](releasing.md#verify-a-release)
 before you rely on it.
 

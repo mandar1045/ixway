@@ -51,7 +51,7 @@ def build_base(name, output, architecture):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("image", help="Local candidate image tag")
-    parser.add_argument("--version", default="2026.12.1-local", help="Version packaged into the release")
+    parser.add_argument("--version", default="2026.12.2-local", help="Version packaged into the release")
     args = parser.parse_args()
     if not re.fullmatch(r"[0-9]+\.[0-9]+\.[0-9]+(?:-[a-zA-Z0-9.-]+)?", args.version):
         parser.error("Expected an immutable semantic version")

@@ -3,7 +3,7 @@ variable "RUNTIME_CONTEXT" {}
 variable "PLATFORM" {}
 variable "IMAGE" {}
 variable "REVISION" {}
-variable "VERSION" { default = "2026.12.1-local" }
+variable "VERSION" { default = "2026.12.2-local" }
 
 target "base" {
   context = "."

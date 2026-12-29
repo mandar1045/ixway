@@ -1,6 +1,6 @@
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="design/telemetry/brand/svg/ixway-lockup-paper.svg"><img src="design/telemetry/brand/svg/ixway-lockup-ink.svg" width="240" alt="Ixway"></picture></p>
+<p align="center"><img src="design/telemetry/brand/svg/ixway-lockup-tile.svg" width="260" alt="Ixway"></p>
 
-<p align="center">Ixway is an open-source gateway between your coding agents and the models they call.<br><strong>See what your coding agents did, what it cost, and where they wasted tokens.</strong></p>
+<p align="center">Ixway is an open-source AI gateway for your coding agents, apps and teams.<br><strong>See, govern and optimize every AI token your organization sends through it.</strong></p>
 
 <p align="center"><a href="https://ixway.ai">Website</a> · <a href="https://docs.ixway.ai">Documentation</a> · <a href="#self-host-ixway">Quickstart</a> · <a href="https://github.com/Ixway-Labs/ixway/discussions">Discussions</a></p>
 

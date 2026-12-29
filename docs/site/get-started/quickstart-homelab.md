@@ -16,7 +16,7 @@ command line.
 >
 > Step 1 checks out the newest release tag, and step 2 selects the image with
 > the same version. To run another release, check out its tag in step 1, for
-> example `git checkout v2026.12.1`. To compile Ixway yourself, see
+> example `git checkout v2026.12.2`. To compile Ixway yourself, see
 > [Build from source instead](#build-from-source).
 
 ## Install and send a first request {: #install}
@@ -58,7 +58,7 @@ command line.
    ```
 
    **Check:** the last line prints the release you checked out, such as
-   `IXWAY_IMAGE_TAG=2026.12.1`. `IXWAY_PUBLIC_URL` is the origin in every link
+   `IXWAY_IMAGE_TAG=2026.12.2`. `IXWAY_PUBLIC_URL` is the origin in every link
    Ixway generates, sign-in links included, and `PHX_HOST` is its host name.
    Keep `ixway.env` private: its encryption key protects the provider
    credentials you store.

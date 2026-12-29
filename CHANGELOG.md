@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## 2026.12.2
+
+[All changes on GitHub](https://github.com/Ixway-Labs/ixway/compare/a4db67cc7fe6dccc082046f3d3f788662c63c44b...v2026.12.2)
+
 - **Behaviour change: Ixway looks for efficiency findings on the organization's
   behalf, and permissions decide who sees them:** a recurring scan used to run
   with the access of the person who enabled it, so it stopped when they left,
@@ -51,6 +55,10 @@
   started just before the page opened.
 - **API Documentation links its guides on docs.ixway.ai:** six links under
   **Guides** opened the Markdown files on GitHub.
+- **HTTP client update for CVE-2026-155482:** Mint, the library Ixway uses to
+  call providers, is updated to 1.12.2. A server Ixway called could send a very
+  long `Content-Length` header and make Ixway spend CPU on every part of the
+  response. The advisory rates it medium.
 
 ## 2026.12.1
 

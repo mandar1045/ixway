@@ -207,6 +207,22 @@ def icon_svg(bg, fg, rx, frac, px=None):
             f'<title>ixway</title>{tile}<path fill="{fg}" d="{art.d(ox, oy, k)}"/></svg>\n')
 
 
+def lockup_tile_svg(bg, fg, pad=17, corner=10 / 48):
+    """The horizontal lockup on a rounded tile, for grounds we don't control.
+
+    `pad` is the clear space on every side: at least half the mark's height
+    (16.7 units). `corner` is the radius as a share of the tile's height, the
+    favicon's proportion. The path is moved by a transform, so its data stays
+    identical to the plain lockup's.
+    """
+    art = ARTS["lockup"]
+    w, h = (side + 2 * pad for side in art.size)
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {num(w)} {num(h)}" '
+            f'role="img" aria-label="ixway"><title>ixway</title>'
+            f'<rect width="{num(w)}" height="{num(h)}" rx="{num(h * corner)}" fill="{bg}"/>'
+            f'<path fill="{fg}" transform="translate({num(pad)} {num(pad)})" d="{art.d()}"/></svg>\n')
+
+
 ICONS = {
     # favicon / UI tile: lime, ink mark, the Telemetry brand chip
     "favicon": (LIME, INK, 10, 0.70),
@@ -230,6 +246,7 @@ for name, art in ARTS.items():
         write(f"svg/ixway-{name}-{cname}.svg", svg_logo(art, col, TITLES[name]))
 for name, (bg, fg, rx, frac) in ICONS.items():
     write(f"icons/{name}.svg", icon_svg(bg, fg, rx, frac))
+write("svg/ixway-lockup-tile.svg", lockup_tile_svg(LIME, INK))
 
 if __name__ == "__main__" and os.environ.get("REPORT"):
     for n, a in ARTS.items():

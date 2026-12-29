@@ -21,7 +21,7 @@ services:
       context: ..
       dockerfile: Dockerfile
       args:
-        VERSION: ${IXWAY_BUILD_VERSION:-2026.12.1-local}
+        VERSION: ${IXWAY_BUILD_VERSION:-2026.12.2-local}
         # The commit the bill of materials names as the source revision.
         REVISION: ${IXWAY_BUILD_REVISION:-unknown}
         XLA_TARGET: ${XLA_TARGET:-cpu}

@@ -2,7 +2,7 @@
 ARG BUILD_TOOLS=local-wolfi-builder
 ARG ARCHIVE_TOOLS=local-wolfi-builder
 ARG RUNTIME_BASE_IMAGE=local-wolfi-runtime
-ARG VERSION=2026.12.1-local
+ARG VERSION=2026.12.2-local
 ARG REVISION=unknown
 ARG CREATED=unknown
 ARG TARGETARCH
